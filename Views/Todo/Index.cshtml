@@ -1,0 +1,98 @@
+﻿@model List<TodoSession.Models.Todo>
+@{
+    ViewData["Title"] = "Liste des Todos";
+    var theme = ViewBag.theme as string ?? "light"; 
+
+<h1>Liste des Todos</h1>
+<p>Thème actuel : <strong>@theme</strong></p>
+<p>Nombre total : <strong>@ViewBag.count</strong> tâche(s)</p>
+
+<p>
+    <a asp-action="SetTheme" asp-route-theme="light" class="btn btn-light">Clair</a>
+    <a asp-action="SetTheme" asp-route-theme="dark" class="btn btn-dark">Sombre</a>
+    <a asp-action="Add" class="btn btn-primary">Ajouter un TODO</a>
+</p>
+
+@if (TempData["Success"] != null)
+{
+    <p style="color:green;">@TempData["Success"]</p>
+}
+
+@if (Model == null || !Model.Any())
+{
+    <p>Aucun TODO enregistré.</p>
+}
+else
+{
+    <table border="1" cellpadding="5">
+        <thead>
+            <tr>
+                <th>Libellé</th>
+                <th>Description</th>
+                <th>Date limite</th>
+                <th>Statut</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var todo in Model)
+            {
+                <tr>
+                    <td>@todo.libelle</td>
+                    <td>@todo.description</td>
+                    <td>@todo.datelimite</td>
+                    <td>@todo.statut</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@todo.Id" class="btn btn-warning btn-sm">Modifier</a>
+                        <form asp-action="Delete" method="post" style="display:inline;">
+                            <input type="hidden" name="id" value="@todo.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Supprimer</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<style>
+    .btn {
+        padding: 3px 8px;
+        text-decoration: none;
+        border-radius: 3px;
+    }
+
+    .btn-sm {
+        font-size: 0.8rem;
+    }
+
+    .btn-primary {
+        background-color: #007bff;
+        color: white;
+        border: none;
+    }
+
+    .btn-warning {
+        background-color: #ffc107;
+        color: black;
+        border: none;
+    }
+
+    .btn-danger {
+        background-color: #dc3545;
+        color: white;
+        border: none;
+    }
+
+    .btn-light {
+        background-color: #f8f9fa;
+        color: black;
+        border: 1px solid #ccc;
+    }
+
+    .btn-dark {
+        background-color: #212529;
+        color: white;
+        border: none;
+    }
+</style>

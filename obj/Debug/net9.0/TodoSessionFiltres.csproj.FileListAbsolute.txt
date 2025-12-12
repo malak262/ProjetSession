@@ -1,0 +1,9 @@
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.csproj.AssemblyReference.cache
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.AssemblyInfoInputs.cache
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.AssemblyInfo.cs
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.csproj.CoreCompileInputs.cache
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.RazorAssemblyInfo.cache
+C:\Users\malik\source\repos\TodoSession\TodoSession\obj\Debug\net9.0\TodoSessionFiltres.RazorAssemblyInfo.cs
